@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Same-origin only: hand tracking runs on this device and nothing is reported anywhere -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' blob: data:; connect-src 'self' blob: data:">
+<meta name="theme-color" content="#1d2c58">
+<title>Plant a Christmas tree</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3l8 11h-4l6 8H6l6-8H8z' fill='%232f6b4a'/><path d='M14 22h4v6h-4z' fill='%236b4630'/><circle cx='16' cy='4' r='3' fill='%23ffc861'/></svg>">
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/tree-app.js">
+</head>
+<body data-screen="loading">
+<canvas id="scene" aria-label="A Christmas tree in a snowfield"></canvas>
+<canvas id="overlay" aria-hidden="true"></canvas>
+<div class="shade" aria-hidden="true"></div>
+
+<main id="start">
+  <h1>Plant a Christmas tree</h1>
+  <p class="lead">Hold out your hand and start with a seed.<br>Lift it tall, wind the lights, hang the ornaments, set the star.</p>
+  <div class="actions">
+    <button id="btn-cam" class="primary">Use my camera</button>
+    <button id="btn-mouse">Use mouse or touch</button>
+    <button id="btn-demo" class="text">Watch the demo</button>
+  </div>
+  <p id="status" role="status">Camera video is processed on your device and never uploaded.</p>
+  <p class="other"><a href="ascii.html">See the ASCII version</a></p>
+</main>
+
+<section id="guide" aria-live="polite">
+  <canvas id="hint" aria-hidden="true"></canvas>
+  <div>
+    <h2 id="title"></h2>
+    <p id="how"></p>
+    <p id="note"></p>
+  </div>
+</section>
+
+<nav id="steps" aria-label="Steps"></nav>
+
+<div id="wish" aria-hidden="true"><span>Merry<br> Christmas</span></div>
+
+<div id="tools">
+  <button id="btn-sound" aria-pressed="true">Sound on</button>
+  <button id="btn-again">Start over</button>
+</div>
+<noscript>This page needs JavaScript.</noscript>
+<script type="module" src="js/tree-app.js"></script>
+</body>
+</html>
