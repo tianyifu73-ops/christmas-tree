@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Same-origin only: hand tracking runs on this device and nothing is reported anywhere -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' blob: data:; connect-src 'self' blob: data:">
 <meta name="theme-color" content="#1d2c58">
-<title>Plant a Christmas tree</title>
+<title>种一棵圣诞树</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3l8 11h-4l6 8H6l6-8H8z' fill='%232f6b4a'/><path d='M14 22h4v6h-4z' fill='%236b4630'/><circle cx='16' cy='4' r='3' fill='%23ffc861'/></svg>">
-<link rel="stylesheet" href="css/style.css">
-<link rel="modulepreload" href="js/tree-app.js">
+<link rel="stylesheet" href="css/style.css?v=zh1">
+<link rel="modulepreload" href="js/tree-app.js?v=zh1">
 </head>
 <body data-screen="loading">
 <canvas id="scene" aria-label="A Christmas tree in a snowfield"></canvas>
@@ -44,8 +44,11 @@
 <div id="tools">
   <button id="btn-sound" aria-pressed="true">Sound on</button>
   <button id="btn-again">Start over</button>
+  <button id="language" type="button" lang="en" aria-label="Switch to English" title="Switch to English">
+    <span lang="zh-CN" aria-hidden="true">中</span><i aria-hidden="true">/</i><span lang="en" aria-hidden="true">EN</span>
+  </button>
 </div>
-<noscript>This page needs JavaScript.</noscript>
-<script type="module" src="js/tree-app.js"></script>
+<noscript>请启用 JavaScript 后再试。 / This page needs JavaScript.</noscript>
+<script type="module" src="js/tree-app.js?v=zh1"></script>
 </body>
 </html>
