@@ -8,9 +8,9 @@
 <meta name="theme-color" content="#0b0e18">
 <title>种一棵圣诞树 · ASCII 字符画版</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3l8 11h-4l6 8H6l6-8H8z' fill='%232f6b4a'/><path d='M14 22h4v6h-4z' fill='%236b4630'/><circle cx='16' cy='4' r='3' fill='%23ffc861'/></svg>">
-<link rel="stylesheet" href="css/style.css?v=zh2">
+<link rel="stylesheet" href="css/style.css?v=cam3">
 <link rel="stylesheet" href="css/ascii.css?v=zh1">
-<link rel="modulepreload" href="js/tree-app.js?v=zh1">
+<link rel="modulepreload" href="js/tree-app.js?v=cam3">
 </head>
 <body data-screen="loading" data-mode="ascii">
 <canvas id="scene" aria-label="A Christmas tree in a snowfield"></canvas>
@@ -69,7 +69,15 @@
     <span lang="zh-CN" aria-hidden="true">中</span><i aria-hidden="true">/</i><span lang="en" aria-hidden="true">EN</span>
   </button>
 </div>
+<aside id="cam-preview" hidden aria-label="前置摄像头">
+  <video id="cam-video" autoplay muted playsinline disablepictureinpicture></video>
+  <div class="cam-bar">
+    <span id="cam-label" role="status"></span>
+    <button id="cam-min" type="button" aria-controls="cam-video" aria-expanded="true">−</button>
+    <button id="cam-close" type="button">×</button>
+  </div>
+</aside>
 <noscript>请启用 JavaScript 后再试。 / This page needs JavaScript.</noscript>
-<script type="module" src="js/tree-app.js?v=zh1"></script>
+<script type="module" src="js/tree-app.js?v=cam3"></script>
 </body>
 </html>
